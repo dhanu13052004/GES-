@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - IIEC</title>
+    <link rel="shortcut icon" href="assets/img/favicon.png" type="images/x-icon" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script src="assets/js/auth.js"></script>
+    <style>
+        body {
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .login-wrapper {
+            width: 100%;
+            max-width: 400px;
+            padding: 15px;
+        }
+
+        .login-container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .login-logo {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .login-logo img {
+            max-height: 80px;
+        }
+
+        .form-control {
+            height: 50px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+
+        .grd-btn {
+            width: 100%;
+            border: none;
+            height: 50px;
+            border-radius: 5px;
+            background: #bb131b;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .grd-btn:hover {
+            background: #a00f16;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-wrapper">
+        <div class="login-container">
+            <div class="login-logo">
+                <img src="assets/img/logo/logo.svg" alt="IIEC Logo">
+            </div>
+            <h3 class="text-center mb-4">Welcome Back</h3>
+            <form onsubmit="event.preventDefault(); login(this.username.value, this.password.value);">
+                <div class="mb-3">
+                    <label class="form-label">Username</label>
+                    <input type="text" name="username" class="form-control" placeholder="admin" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" name="password" class="form-control" placeholder="admin" required>
+                </div>
+                <button type="submit" class="grd-btn">Login</button>
+            </form>
+            <div class="text-center mt-3">
+                <a href="index.html" class="text-muted"><i class="far fa-arrow-left"></i> Back to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
